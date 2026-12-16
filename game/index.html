@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLOUD BAKERY TWINS — 8 sky-bakery scenes, 56 fair differences</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="masthead">
+    <div id="brand">
+      <h1>CLOUD BAKERY <span>TWINS</span></h1>
+      <p id="tagline">Two twin bakeries float above the clouds — but the night baker changed <b>7 things</b> in every scene. Spot all <b>56 fair differences</b> across <b>8 scenes</b>.</p>
+    </div>
+    <div id="scoreboard">
+      <div class="stat" id="stat-found"><label>FOUND</label><strong id="found-count">0 / 7</strong><small id="remain-count">7 still hiding</small></div>
+      <div class="stat" id="stat-clock"><label>TIME / PAR</label><strong id="clock">0:00</strong><small id="par">par 1:30</small></div>
+      <div class="stat" id="stat-streak"><label>STREAK</label><strong id="streak">×1</strong><small id="streak-note">finds in a row</small></div>
+      <div class="stat" id="stat-score"><label>SCORE</label><strong id="score">0</strong><small id="score-formula">100×streak · hint −40 · miss −25</small></div>
+    </div>
+  </header>
+
+  <nav id="scene-strip" aria-label="Scenes"></nav>
+
+  <main id="stage">
+    <div id="panel-labels"><span id="label-left">ORIGINAL BAKERY</span><span id="scene-title">Scene 1 · Sunrise Croissant Dock</span><span id="label-right">TWIN BAKERY — 7 CHANGES</span></div>
+    <canvas id="board" width="1160" height="440"></canvas>
+    <div id="toast" role="status"></div>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title">Scene complete!</h2>
+        <p id="overlay-body"></p>
+        <div id="overlay-stars"></div>
+        <button id="overlay-next" type="button">Next scene →</button>
+      </div>
+    </div>
+  </main>
+
+  <footer id="controls">
+    <button id="btn-hint" type="button">💡 Hint <kbd>H</kbd> <span id="hints-left">(3 left, −40)</span></button>
+    <button id="btn-lens" type="button">🔍 Magnifier <kbd>M</kbd></button>
+    <button id="btn-restart" type="button">↺ Restart scene <kbd>R</kbd></button>
+    <button id="btn-sound" type="button">🔔 Sound on</button>
+    <p id="howto">Click either picture where they differ · <kbd>←↑↓→</kbd> move the brass ring · <kbd>Enter</kbd> mark · <kbd>1–8</kbd> jump scene · wrong clicks cost −25 and break your streak</p>
+  </footer>
+  <div id="selftest" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
